@@ -1,96 +1,96 @@
-# Fale conosco — Faculdade Horizonte
+# Fale Conosco — Faculdade Horizonte
 
-Página de contato para uma faculdade fictícia, desenvolvida com **HTML, CSS e JavaScript puros** (sem frameworks). O projeto começou como um exercício de front-end em que pratiquei marcação semântica, estilos responsivos e interatividade básica.
+Página de contato de uma faculdade fictícia, desenvolvida com **HTML, CSS e JavaScript puros** (sem frameworks). O projeto começou como um exercício de front-end para praticar marcação semântica, estilização responsiva e interatividade básica.
 
-🔗 **Demonstração online:** https://eumarllonlrn.github.io/college-contact-form/
+🔗 **Demonstração:** https://eumarllonlran0.github.io/formulario-contato-faculdade/
 
 ## Funcionalidades
 
-- Formulário dividido em duas seções, **Sobre você** e **Sua mensagem**
-- Validação nativa do navegador (campos obrigatórios, formato de e-mail e comprimento mínimo)
-- Mensagens de erro exibidas apenas depois que o usuário interage com o campo e associadas a ele via `aria-describedby` para leitores de tela
-- Seletor de perfil com opções em formato de chips (Futuro aluno, Aluno atual etc.)
-- Contador de caracteres em tempo real no campo da mensagem
-- Máscara automática de telefone no formato brasileiro `(00) 00000-0000`
-- O texto do botão muda para “Enviando…” para evitar envios duplicados
+- Formulário dividido em duas seções: **Sobre você** e **Sua mensagem**
+- Validação nativa do navegador (campos obrigatórios, formato de e-mail e tamanho mínimo)
+- Mensagens de erro exibidas somente depois que o usuário interage com o campo, vinculadas a ele por `aria-describedby` para leitores de tela
+- Seletor de perfil estilizado como "chips" (Futuro aluno, Aluno matriculado etc.)
+- Contador de caracteres em tempo real no campo de mensagem
+- Máscara automática de telefone no formato brasileiro: `(00) 00000-0000`
+- Botão de envio muda para "Enviando…" para evitar envios duplicados
 - Página de agradecimento que cumprimenta o usuário pelo nome
 - Layout responsivo (funciona bem em dispositivos móveis)
-- Modo escuro automático que segue o tema do sistema
-- Respeito à preferência de acessibilidade para reduzir movimentos
+- Modo escuro automático, que acompanha o tema do sistema
+- Respeita a configuração de acessibilidade "reduzir movimento"
 
 ## Tecnologias
 
-| Tecnologia | Finalidade |
+| Tecnologia | Uso |
 | --- | --- |
 | HTML5 | Estrutura semântica e validação do formulário |
-| CSS3 | Propriedades personalizadas, Grid, Flexbox, `clamp()`, media queries e pseudoclasses |
+| CSS3 | Propriedades personalizadas, Grid, Flexbox, `clamp()`, media queries e pseudo-classes |
 | JavaScript | Tratamento de eventos, manipulação do DOM e `sessionStorage` |
-| Google Fonts | Fraunces (títulos) e Inter (corpo do texto) |
+| Google Fonts | Fraunces (títulos) e Inter (texto) |
 
 ## Estrutura do projeto
 
 ```
 .
-├── index.html          # Contact form page
-├── thank-you.html      # Page shown after submission
+├── index.html        # Página do formulário de contato
+├── obrigado.html     # Página exibida após o envio
 ├── css/
-│   └── styles.css      # All styles
+│   └── styles.css    # Todos os estilos
 └── js/
-    └── main.js         # Character counter, phone mask, and form submission
+    └── main.js       # Contador de caracteres, máscara de telefone e envio do formulário
 ```
 
-## Como começar
+## Como executar
 
-Não é necessário instalar nada.
+Não é preciso instalar nada:
 
 1. Baixe ou clone o repositório
    ```bash
-   git clone https://github.com/eumarllonlrn/college-contact-form.git
+   git clone https://github.com/eumarllonlran0/formulario-contato-faculdade.git
    ```
-2. Abra `index.html` no navegador
+2. Abra o `index.html` no navegador
 
-> No VS Code, a extensão **Live Server** recarrega a página automaticamente a cada alteração.
+> Dica: no VS Code, a extensão **Live Server** recarrega a página automaticamente a cada alteração.
 
 ## O que aprendi
 
 ### HTML
 
-- Estruturei o formulário com tags **semânticas** como `<main>`, `<form>`, `<fieldset>` e `<legend>` para agrupar campos relacionados.
-- Associei cada `<label>` ao campo correspondente com `for` e `id`. Isso melhora a acessibilidade e permite que o usuário clique no rótulo para dar foco ao campo.
-- Organizei as opções de perfil em um `<fieldset>` próprio com `<legend>`, o recurso nativo para identificar um grupo de botões de opção.
-- Associei cada mensagem de erro ao respectivo campo com `aria-describedby` para que leitores de tela anunciem a mensagem.
-- Usei os tipos de campo adequados (`email`, `tel`, `radio` e `checkbox`) e atributos como `required`, `minlength`, `maxlength` e `autocomplete`. Assim, o próprio navegador valida os dados e ajuda o usuário no preenchimento.
-- Aprendi a diferença entre usar `<br>` para criar espaçamento e controlar o espaçamento com CSS.
+- Estruturei o formulário com tags **semânticas**: `<main>`, `<form>`, `<fieldset>` e `<legend>` para agrupar campos relacionados.
+- Vinculei cada `<label>` ao seu campo com `for` e `id`, o que melhora a acessibilidade e permite clicar no rótulo para focar o campo.
+- Agrupei os chips de perfil em um `<fieldset>` próprio com `<legend>`, a forma nativa de rotular um grupo de botões de opção.
+- Vinculei cada mensagem de erro ao seu campo com `aria-describedby`, para que os leitores de tela a anunciem.
+- Usei os tipos de input corretos (`email`, `tel`, `radio`, `checkbox`) e atributos como `required`, `minlength`, `maxlength` e `autocomplete`, para que o próprio navegador valide os dados e ajude o usuário.
+- Entendi a diferença entre usar `<br>` para espaçamento e deixar o espaçamento a cargo do CSS.
 
 ### CSS
 
-- Organizei cores e tamanhos em **propriedades personalizadas** (`:root`), o que permite alterar o tema editando poucos valores.
-- Implementei o **modo escuro** com `prefers-color-scheme` redefinindo apenas essas variáveis e desativei as transições com `prefers-reduced-motion`.
-- Usei `:is()` para aplicar uma regra a vários seletores e `clamp()` para ajustar o tamanho do título à largura da tela.
-- Usei **Grid** para posicionar os campos lado a lado e **Flexbox** para alinhar rótulos, chips e a caixa de seleção.
-- Criei um layout **responsivo** com `@media`. Em dispositivos móveis, os campos ficam em uma coluna e o botão ocupa toda a largura.
-- Estilizei os estados de interação `:hover`, `:focus-visible`, `:checked` e `:user-invalid`.
-- Transformei os botões de opção em chips ocultando visualmente o campo e estilizando o `<span>` adjacente com o combinador `+`.
-- **Aprendi bastante com um erro.** Esqueci um `;` e uma `}` em uma regra e todo o CSS abaixo dela parou de funcionar. Aprendi a conferir o fechamento das chaves e a prestar atenção aos avisos do editor.
+- Organizei cores e tamanhos em **propriedades personalizadas** (`:root`), de modo que o tema pode ser alterado editando poucos valores.
+- Implementei o **modo escuro** com `prefers-color-scheme`, redefinindo apenas essas variáveis, e desativei as transições com `prefers-reduced-motion`.
+- Usei `:is()` para aplicar uma regra a vários seletores e `clamp()` para um título que se ajusta ao tamanho da tela.
+- Usei **Grid** para posicionar campos lado a lado e **Flexbox** para alinhar rótulos, chips e a caixa de seleção.
+- Deixei o layout **responsivo** com `@media`: no celular, os campos ficam em uma única coluna e o botão ocupa toda a largura.
+- Estilizei os estados de interação: `:hover`, `:focus-visible`, `:checked` e `:user-invalid`.
+- Transformei os botões de opção em chips ocultando visualmente o input e estilizando o `<span>` adjacente com o combinador `+`.
+- **Um bug que me ensinou muito:** esqueci um `;` e uma `}` em uma regra, e todo o CSS abaixo dela parou de funcionar. Aprendi a conferir se as chaves estão fechadas corretamente e a prestar atenção aos avisos do editor.
 
 ### JavaScript
 
-- Dividi o script em funções pequenas, com nomes claros (`formatPhone`, `saveName`, `retrieveName`, `setUpForm` e `setUpThankYouPage`), cada uma com uma única responsabilidade.
+- Dividi o script em funções pequenas e com nomes claros (`formatPhone`, `saveName`, `retrieveName`, `setUpForm`, `setUpThankYouPage`), cada uma com uma única responsabilidade.
 - Selecionei elementos com `getElementById` e `form.elements` e tratei as ações do usuário com `addEventListener`.
 - Criei um **contador de caracteres** atualizado no evento `input`.
-- Criei uma **máscara de telefone** com uma expressão regular (`/\D/g`) para manter apenas os dígitos antes de formatá-los.
-- No envio, chamei `event.preventDefault()`, desativei o botão, salvei o nome em `sessionStorage` e redirecionei o usuário para a página definida no `action` do formulário.
-- Usei `try/catch` para manter a página funcionando mesmo se o navegador bloquear o armazenamento.
+- Criei uma **máscara de telefone** usando uma expressão regular (`/\D/g`) para manter apenas os dígitos antes de formatá-los.
+- No envio, chamei `event.preventDefault()`, desativei o botão, salvei o nome no `sessionStorage` e redirecionei para a página definida no `action` do formulário.
+- Usei `try/catch` para que a página continue funcionando mesmo se o navegador bloquear o armazenamento.
 - Aprendi a usar **um único arquivo JS em duas páginas**, verificando se cada elemento existe antes de usá-lo.
 
 ## Próximos passos
 
-- [ ] Enviar os dados para um backend real ou um serviço de formulários (como Formspree)
+- [ ] Enviar os dados para um backend real em Python (ex.: uma API com FastAPI) ou um serviço de formulários (ex.: Formspree)
 - [x] Adicionar modo escuro com `prefers-color-scheme`
-- [x] Associar as mensagens de erro aos campos com `aria-describedby`
-- [x] Organizar o grupo de chips em um `<fieldset>` próprio
+- [x] Vincular as mensagens de erro aos campos com `aria-describedby`
+- [x] Colocar o grupo de chips em um `<fieldset>` próprio
 - [ ] Adicionar um botão para alternar manualmente entre os temas claro e escuro
 
 ## Autor
 
-Desenvolvido por **Marllon Lorran** — [LinkedIn](https://www.linkedin.com/in/eumarllonlrn/) · [GitHub](https://github.com/eumarllonlrn)
+Desenvolvido por **Marllon Lorran** — [LinkedIn](https://www.linkedin.com/in/eumarllonlran0/) · [GitHub](https://github.com/eumarllonlran0)
