@@ -1,4 +1,4 @@
-# Fale Conosco — Faculdade Horizonte
+# Fale conosco — Faculdade Horizonte
 
 Página de contato de uma faculdade fictícia, desenvolvida com **HTML, CSS e JavaScript puros** (sem frameworks). O projeto começou como um exercício de Frontend para praticar marcação semântica, estilização responsiva e interatividade básica.
 
