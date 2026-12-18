@@ -2,7 +2,7 @@
 
 Contact page for a fictional college, built with **plain HTML, CSS, and JavaScript** (no frameworks). The project started as a Frontend exercise to practice semantic markup, responsive styling, and basic interactivity.
 
-🔗 **Live demo:** https://eumarllonlran.github.io/college-contact-form/
+🔗 **Live demo:** https://marllonlran.github.io/college-contact-form/
 
 ## Features
 
@@ -45,7 +45,7 @@ No installation required:
 
 1. Download or clone the repository
    ```bash
-   git clone https://github.com/eumarllonlran/college-contact-form.git
+   git clone https://github.com/marllonlran/college-contact-form.git
    ```
 2. Open `index.html` in your browser
 
@@ -93,4 +93,4 @@ No installation required:
 
 ## Author
 
-Built by **Marllon Lorran** — [LinkedIn](https://www.linkedin.com/in/eumarllonlran0/) · [GitHub](https://github.com/eumarllonlran)
+Built by **Marllon Lorran** — [LinkedIn](https://www.linkedin.com/in/marllonlran/) · [GitHub](https://github.com/marllonlran)
